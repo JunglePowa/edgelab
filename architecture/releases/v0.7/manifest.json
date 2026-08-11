@@ -1,0 +1,31 @@
+{
+  "version": "0.7.0",
+  "title": "Risk, Backtesting & Paper Trading",
+  "file_count": 24,
+  "files": [
+    "README.md",
+    "docs/adr/ADR-037-to-044.md",
+    "docs/backtesting/AUTO_DISABLE.md",
+    "docs/backtesting/BACKTEST_ENGINE.md",
+    "docs/backtesting/CONFIGURATION.md",
+    "docs/backtesting/METRICS.md",
+    "docs/backtesting/MONTE_CARLO.md",
+    "docs/backtesting/QUALITY_GATES.md",
+    "docs/backtesting/SIMULATION.md",
+    "docs/backtesting/TIMELINE_AND_REPLAY.md",
+    "docs/diagrams/backtest-flow.puml",
+    "docs/diagrams/risk-flow.puml",
+    "docs/paper-trading/LEDGER.md",
+    "docs/paper-trading/RECONCILIATION.md",
+    "docs/paper-trading/SETTLEMENT.md",
+    "docs/paper-trading/VIRTUAL_BET.md",
+    "docs/risk/EXPOSURE_AND_PORTFOLIO.md",
+    "docs/risk/RISK_ENGINE.md",
+    "docs/risk/STAKING_PLANS.md",
+    "docs/risk/STOP_RULES.md",
+    "examples/backtest.yaml",
+    "examples/risk_policy.yaml",
+    "prompts/NEXT_PHASE_v0.8.md",
+    "manifest.json"
+  ]
+}

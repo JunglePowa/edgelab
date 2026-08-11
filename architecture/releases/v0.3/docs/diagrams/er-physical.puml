@@ -1,0 +1,93 @@
+@startuml
+title EdgeLab v0.3 Physical ER Overview
+
+entity country
+entity competition
+entity season
+entity team
+entity team_alias
+entity venue
+entity match
+entity match_result
+entity match_schedule_version
+entity data_provider
+entity raw_payload
+entity import_batch
+entity import_item
+entity import_error
+entity provider_entity_mapping
+entity bookmaker
+entity market
+entity selection
+entity odds_snapshot
+entity team_match_statistics
+entity team_rating_snapshot
+entity feature_definition
+entity feature_version
+entity feature_set_version
+entity match_feature_snapshot
+entity dataset_version
+entity experiment
+entity experiment_run
+entity prediction_model
+entity model_version
+entity prediction
+entity strategy
+entity strategy_version
+entity strategy_evaluation
+entity risk_policy
+entity risk_decision
+entity signal
+entity backtest_run
+entity backtest_bet
+entity bankroll
+entity bankroll_account
+entity bankroll_transaction
+entity virtual_bet
+entity virtual_bet_settlement
+
+country ||--o{ competition
+competition ||--o{ season
+country ||--o{ team
+team ||--o{ team_alias
+season ||--o{ match
+team ||--o{ match : home/away
+venue ||--o{ match
+match ||--o| match_result
+match ||--o{ match_schedule_version
+
+data_provider ||--o{ raw_payload
+data_provider ||--o{ import_batch
+raw_payload ||--o{ import_batch
+import_batch ||--o{ import_item
+import_batch ||--o{ import_error
+data_provider ||--o{ provider_entity_mapping
+
+match ||--o{ odds_snapshot
+bookmaker ||--o{ odds_snapshot
+market ||--o{ selection
+selection ||--o{ odds_snapshot
+
+match ||--o{ team_match_statistics
+team ||--o{ team_match_statistics
+team ||--o{ team_rating_snapshot
+
+feature_definition ||--o{ feature_version
+feature_set_version ||--o{ match_feature_snapshot
+match ||--o{ match_feature_snapshot
+match_feature_snapshot ||--o{ prediction
+prediction_model ||--o{ model_version
+model_version ||--o{ prediction
+
+experiment ||--o{ experiment_run
+dataset_version ||--o{ experiment_run
+strategy ||--o{ strategy_version
+strategy_version ||--o{ strategy_evaluation
+prediction ||--o{ strategy_evaluation
+strategy_evaluation ||--o| signal
+risk_policy ||--o{ risk_decision
+signal ||--o| virtual_bet
+virtual_bet ||--o| virtual_bet_settlement
+bankroll ||--o{ bankroll_account
+bankroll_account ||--o{ bankroll_transaction
+@enduml

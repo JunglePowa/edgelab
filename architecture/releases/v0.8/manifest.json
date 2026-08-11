@@ -1,0 +1,19 @@
+{
+  "version": "0.8",
+  "files": [
+    "README.md",
+    "docs/application/DJANGO_APP_MAP.md",
+    "docs/api/REST_RESOURCES.md",
+    "docs/api/OPENAPI.md",
+    "docs/ui/DJANGO_ADMIN.md",
+    "docs/ui/TELEGRAM.md",
+    "docs/ui/DASHBOARD.md",
+    "docs/application/FEATURE_FLAGS.md",
+    "docs/application/ROLES.md",
+    "docs/application/AUDIT.md",
+    "docs/adr/ADR-045.md",
+    "docs/diagrams/app_map.puml",
+    "examples/openapi_paths.yaml",
+    "prompts/NEXT_PHASE_v0.9.md"
+  ]
+}

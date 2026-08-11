@@ -1,0 +1,24 @@
+{
+  "version": "0.3.0",
+  "file_count": 18,
+  "files": [
+    "README.md",
+    "docs/adr/ADR-012-uuid-and-bigint.md",
+    "docs/adr/ADR-013-feature-jsonb-hybrid.md",
+    "docs/adr/ADR-014-closing-odds-policy.md",
+    "docs/adr/ADR-015-textchoices-checks.md",
+    "docs/adr/ADR-016-no-early-partitioning.md",
+    "docs/adr/ADR-017-no-hard-delete-research.md",
+    "docs/database/DATA_DICTIONARY.md",
+    "docs/database/DJANGO_MAPPING_BLUEPRINT.md",
+    "docs/database/ENUM_CATALOGUE.md",
+    "docs/database/INDEXES_AND_QUERIES.md",
+    "docs/database/INTEGRITY_AND_DELETION.md",
+    "docs/database/MIGRATION_PLAN.md",
+    "docs/database/PARTITIONING_AND_RETENTION.md",
+    "docs/database/PHYSICAL_SCHEMA.md",
+    "docs/database/SEED_AND_REFERENCE_DATA.md",
+    "docs/diagrams/er-physical.puml",
+    "prompts/NEXT_PHASE_v0.4.md"
+  ]
+}

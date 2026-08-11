@@ -1,0 +1,16 @@
+@startuml
+title Backtest Replay
+participant Timeline
+participant Prediction
+participant Strategy
+participant Risk
+participant Ledger
+participant Settlement
+
+Timeline -> Prediction: decision event
+Prediction -> Strategy: prediction + market
+Strategy -> Risk: candidate
+Risk -> Ledger: reserve if approved
+Timeline -> Settlement: result event
+Settlement -> Ledger: post result
+@enduml

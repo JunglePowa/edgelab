@@ -1,0 +1,23 @@
+@startuml
+title EdgeLab v0.2 Domain Contexts
+rectangle "Data Platform" { component Competition; component Team; component Match; component Odds; component Statistics; component Provider }
+rectangle "Research Platform" { component Features; component Experiments; component Models; component Backtesting }
+rectangle "Decision Platform" { component Prediction; component Strategy; component Risk; component Signals; component PaperTrading; component Bankroll }
+rectangle "Delivery Platform" { component Admin; component API; component Notifications }
+Competition --> Match
+Team --> Match
+Provider --> Match
+Provider --> Odds
+Provider --> Statistics
+Match --> Features
+Odds --> Features
+Statistics --> Features
+Features --> Prediction
+Prediction --> Strategy
+Strategy --> Risk
+Risk --> Signals
+Signals --> PaperTrading
+PaperTrading --> Bankroll
+Signals --> Notifications
+Backtesting --> Experiments
+@enduml

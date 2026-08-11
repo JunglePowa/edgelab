@@ -1,0 +1,32 @@
+@startuml
+title EdgeLab C4 Context v0.1
+
+actor Researcher
+actor Operator
+actor "Signal Consumer" as Consumer
+
+rectangle EdgeLab {
+  component "Data Platform" as Data
+  component "Research Platform" as Research
+  component "Decision Platform" as Decision
+  component "Delivery Platform" as Delivery
+}
+
+cloud "Football Data Providers" as Football
+cloud "Odds Providers" as Odds
+cloud "Telegram API" as Telegram
+database "Object Storage" as Storage
+
+Researcher --> Delivery
+Operator --> Delivery
+Consumer --> Delivery
+
+Football --> Data
+Odds --> Data
+Data --> Research
+Research --> Decision
+Decision --> Delivery
+Delivery --> Telegram
+Research --> Storage
+
+@enduml

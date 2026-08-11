@@ -1,0 +1,9 @@
+v0.1 Vision
+v0.2 Domain
+v0.3 Data
+v0.4 Platform
+v0.5 Research
+v0.6 Prediction
+v0.7 Risk
+v0.8 Application
+v0.9 DevOps

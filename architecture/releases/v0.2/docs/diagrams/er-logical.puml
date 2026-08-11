@@ -1,0 +1,68 @@
+@startuml
+title EdgeLab v0.2 Logical ER
+entity Competition
+entity Season
+entity Team
+entity Match
+entity MatchParticipant
+entity MatchResult
+entity DataProvider
+entity ProviderEntityMapping
+entity ImportBatch
+entity RawPayload
+entity Market
+entity Selection
+entity OddsSnapshot
+entity FeatureDefinition
+entity FeatureVersion
+entity FeatureSetVersion
+entity MatchFeatureSnapshot
+entity PredictionModel
+entity ModelVersion
+entity Prediction
+entity Strategy
+entity StrategyVersion
+entity StrategyEvaluation
+entity Signal
+entity Experiment
+entity ExperimentRun
+entity DatasetVersion
+entity BacktestRun
+entity BacktestBet
+entity Bankroll
+entity BankrollAccount
+entity BankrollTransaction
+entity VirtualBet
+entity VirtualBetSettlement
+Competition ||--o{ Season
+Season ||--o{ Match
+Match ||--|{ MatchParticipant
+Team ||--o{ MatchParticipant
+Match ||--o| MatchResult
+DataProvider ||--o{ ProviderEntityMapping
+DataProvider ||--o{ ImportBatch
+RawPayload ||--o{ ImportBatch
+Match ||--o{ OddsSnapshot
+Market ||--o{ Selection
+Selection ||--o{ OddsSnapshot
+FeatureDefinition ||--o{ FeatureVersion
+FeatureSetVersion }o--o{ FeatureVersion
+Match ||--o{ MatchFeatureSnapshot
+PredictionModel ||--o{ ModelVersion
+ModelVersion ||--o{ Prediction
+MatchFeatureSnapshot ||--o{ Prediction
+Strategy ||--o{ StrategyVersion
+StrategyVersion ||--o{ StrategyEvaluation
+Prediction ||--o{ StrategyEvaluation
+StrategyEvaluation ||--o| Signal
+Experiment ||--o{ ExperimentRun
+DatasetVersion ||--o{ ExperimentRun
+ModelVersion ||--o{ ExperimentRun
+StrategyVersion ||--o{ ExperimentRun
+BacktestRun ||--o{ BacktestBet
+Bankroll ||--o{ BankrollAccount
+BankrollAccount ||--o{ BankrollTransaction
+Signal ||--o| VirtualBet
+VirtualBet ||--o| VirtualBetSettlement
+VirtualBetSettlement ||--o{ BankrollTransaction
+@enduml

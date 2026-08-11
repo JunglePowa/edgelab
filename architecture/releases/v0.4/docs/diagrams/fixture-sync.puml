@@ -1,0 +1,20 @@
+@startuml
+title Fixture Synchronization
+
+participant Beat
+participant Celery
+participant RateLimiter
+participant FootballDataOrg
+database RAW
+participant Normalize
+database DB
+
+Beat -> Celery: schedule sync
+Celery -> RateLimiter: acquire quota
+RateLimiter --> Celery: allowed
+Celery -> FootballDataOrg: fetch fixtures
+FootballDataOrg --> Celery: JSON
+Celery -> RAW: store payload
+Celery -> Normalize: parse and resolve
+Normalize -> DB: upsert fixtures/status
+@enduml

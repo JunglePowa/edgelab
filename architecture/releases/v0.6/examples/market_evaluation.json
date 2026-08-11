@@ -1,0 +1,12 @@
+{
+  "market": "TOTAL_GOALS_2_5",
+  "decision_time": "2026-08-20T15:00:00Z",
+  "normalization_method": "PROPORTIONAL",
+  "over_odds": "1.91",
+  "under_odds": "1.95",
+  "raw_over_probability": "0.523560",
+  "raw_under_probability": "0.512821",
+  "overround": "1.036381",
+  "normalized_over_probability": "0.505192",
+  "normalized_under_probability": "0.494808"
+}

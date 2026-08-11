@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "file_count": 22,
+  "files": [
+    "README.md",
+    "docs/adr/ADR-007-logical-context-boundaries.md",
+    "docs/adr/ADR-008-snapshots-immutable.md",
+    "docs/adr/ADR-009-ledger-bankroll.md",
+    "docs/adr/ADR-010-feature-registry.md",
+    "docs/adr/ADR-011-no-event-sourcing.md",
+    "docs/architecture/DATA_OWNERSHIP.md",
+    "docs/architecture/ER_BLUEPRINT.md",
+    "docs/architecture/EVENT_MODEL.md",
+    "docs/data/DATA_LINEAGE.md",
+    "docs/data/EXPERIMENT_REGISTRY.md",
+    "docs/data/FEATURE_REGISTRY.md",
+    "docs/data/PROVIDER_MODEL.md",
+    "docs/data/TEMPORAL_MODEL.md",
+    "docs/diagrams/domain-contexts.puml",
+    "docs/diagrams/er-logical.puml",
+    "docs/diagrams/event-flow.puml",
+    "docs/domain/AGGREGATES.md",
+    "docs/domain/DOMAIN_MODEL.md",
+    "docs/domain/ENTITIES.md",
+    "docs/domain/VALUE_OBJECTS.md",
+    "prompts/NEXT_PHASE_v0.3.md"
+  ]
+}

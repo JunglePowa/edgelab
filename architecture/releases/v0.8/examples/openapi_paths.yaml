@@ -1,0 +1,7 @@
+paths:
+  /v1/predictions:
+    get: {}
+  /v1/signals:
+    get: {}
+  /v1/backtests:
+    post: {}

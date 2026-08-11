@@ -1,0 +1,11 @@
+{
+  "target": "OVER_2_5",
+  "model_probability": "0.614",
+  "market_probability": "0.532",
+  "offered_odds": "1.91",
+  "edge_pp": "0.082",
+  "expected_return": "0.17274",
+  "confidence": "MEDIUM",
+  "strategy_version": "portugal_over25_value_v1",
+  "status": "CREATED"
+}

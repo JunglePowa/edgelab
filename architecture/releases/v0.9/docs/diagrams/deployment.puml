@@ -1,0 +1,12 @@
+@startuml
+node Nginx
+node Django
+node Celery
+database PostgreSQL
+queue Redis
+Nginx --> Django
+Django --> PostgreSQL
+Django --> Redis
+Celery --> Redis
+Celery --> PostgreSQL
+@enduml

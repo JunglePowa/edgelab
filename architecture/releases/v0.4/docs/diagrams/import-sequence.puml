@@ -1,0 +1,25 @@
+@startuml
+title Historical Import Sequence
+
+actor Operator
+participant ImportService
+participant ProviderAdapter
+database RawStore
+participant Parser
+participant Resolver
+database PostgreSQL
+participant Quality
+
+Operator -> ImportService: start import
+ImportService -> ProviderAdapter: discover/download
+ProviderAdapter --> ImportService: response + metadata
+ImportService -> RawStore: persist immutable payload
+ImportService -> Parser: parse raw
+Parser --> ImportService: provider DTOs
+ImportService -> Resolver: resolve identities
+Resolver --> ImportService: mappings/review items
+ImportService -> PostgreSQL: upsert normalized facts
+ImportService -> Quality: run checks
+Quality --> ImportService: report
+ImportService --> Operator: batch result
+@enduml

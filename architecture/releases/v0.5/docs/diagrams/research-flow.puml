@@ -1,0 +1,25 @@
+@startuml
+title EdgeLab v0.5 Research Flow
+database NormalizedData
+component FeatureEngine
+database FeatureSnapshots
+component DatasetBuilder
+database DatasetVersion
+component ExperimentRegistry
+component Trainer
+component Validator
+component Calibrator
+database ModelRegistry
+component Reporter
+NormalizedData --> FeatureEngine
+FeatureEngine --> FeatureSnapshots
+FeatureSnapshots --> DatasetBuilder
+DatasetBuilder --> DatasetVersion
+ExperimentRegistry --> DatasetBuilder
+DatasetVersion --> Trainer
+Trainer --> Validator
+Validator --> Calibrator
+Calibrator --> ModelRegistry
+ModelRegistry --> Reporter
+Reporter --> ExperimentRegistry
+@enduml

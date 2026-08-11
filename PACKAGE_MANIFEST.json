@@ -1,0 +1,80 @@
+{
+  "package": "EdgeLab Codex Complete Pack",
+  "version": "1.2.0",
+  "architecture_releases": [
+    {
+      "version": "v0.1",
+      "source_archive": "edgelab_v0.1.zip",
+      "sha256": "5821a1a9bf2a00997b49005851dc602fb2a393bde64f230f3b2f2f4c37be34d5",
+      "entries": 14
+    },
+    {
+      "version": "v0.1.1",
+      "source_archive": "edgelab_v0.1.1_free_data_sources.zip",
+      "sha256": "ef6ede08f9478526b1b562d7c7904cfddae214fbbb2704c0819a440879d11873",
+      "entries": 14
+    },
+    {
+      "version": "v0.2",
+      "source_archive": "edgelab_v0.2_domain_data_blueprint.zip",
+      "sha256": "b727ae4938ab96bbd876467cfaf0a5959401cc69fcde0ff4e0973f867011cf36",
+      "entries": 23
+    },
+    {
+      "version": "v0.3",
+      "source_archive": "edgelab_v0.3_physical_data_model.zip",
+      "sha256": "03dad17dc0783954ee65591e29f6fd4a76812255c6daa62f57110229ffb449d0",
+      "entries": 19
+    },
+    {
+      "version": "v0.4",
+      "source_archive": "edgelab_v0.4_data_platform.zip",
+      "sha256": "c444d6c19e12ea5096121cdffa9827c534657feaa142efda518ec8a5fdad5af8",
+      "entries": 32
+    },
+    {
+      "version": "v0.5",
+      "source_archive": "edgelab_v0.5_research_platform.zip",
+      "sha256": "683b79f9f1adbe2747ff228d768124f0e6ae3dbd715d2e76b54bef379d144518",
+      "entries": 36
+    },
+    {
+      "version": "v0.6",
+      "source_archive": "edgelab_v0.6_prediction_value_strategy.zip",
+      "sha256": "f0fd6df3ba2d8ac34c2771b076bbc97243c0c0990e17a5cfbbb21bdac0adc53c",
+      "entries": 44
+    },
+    {
+      "version": "v0.7",
+      "source_archive": "edgelab_v0.7_risk_backtesting_paper_trading.zip",
+      "sha256": "d80d2f669a99b694780ca8295378f44c8d21278955d2e6f0240cd298ec40fb17",
+      "entries": 24
+    },
+    {
+      "version": "v0.8",
+      "source_archive": "edgelab_v0.8_application_layer.zip",
+      "sha256": "366fbbdd80fac8670e836da6519162ee608108bdac1ddc4cf9c588ef8e08e16d",
+      "entries": 15
+    },
+    {
+      "version": "v0.9",
+      "source_archive": "edgelab_v0.9_devops_operations.zip",
+      "sha256": "f95d11e6c3a1d1eb0ed3e31822ac9d4d8c39bfef26b61dcffcb38264555a6b93",
+      "entries": 14
+    },
+    {
+      "version": "v1.0",
+      "source_archive": "EdgeLab_v1.0_Codex_Starter_Kit.zip",
+      "sha256": "9f1118951ae2647d231cc3d783271d0ac7fc3ee5f442765e6b397feb5eb11a14",
+      "entries": 19
+    },
+    {
+      "version": "v1.1",
+      "source_archive": "EdgeLab_v1.1_Engineering_Playbook.zip",
+      "sha256": "a486691c6f2e929434c7c528fce3681cfa4579ccddca3433f0db66abf1c93c5b",
+      "entries": 39
+    }
+  ],
+  "entrypoint": "START_HERE.md",
+  "first_phase": "codex/prompts/phases/PHASE_00_FOUNDATION.md"
+}

@@ -1,0 +1,26 @@
+@startuml
+title EdgeLab v0.4 Data Pipeline
+
+cloud Provider
+component Fetch
+database RAW
+component Validate
+component Parse
+component Resolve
+component Normalize
+component Canonicalize
+component QualityGate
+database PostgreSQL
+queue Events
+
+Provider --> Fetch
+Fetch --> RAW
+RAW --> Validate
+Validate --> Parse
+Parse --> Resolve
+Resolve --> Normalize
+Normalize --> PostgreSQL
+PostgreSQL --> Canonicalize
+Canonicalize --> QualityGate
+QualityGate --> Events
+@enduml

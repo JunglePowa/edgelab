@@ -1,0 +1,23 @@
+@startuml
+title EdgeLab v0.2 Event Flow
+participant Provider
+participant Import
+participant Match
+participant Features
+participant Prediction
+participant Strategy
+participant Risk
+participant Signal
+participant Paper
+participant Notification
+Provider -> Import: data received
+Import -> Match: normalized facts
+Match -> Features: Match/odds/stats ready
+Features -> Prediction: FeatureSnapshotBuilt
+Prediction -> Strategy: PredictionCreated
+Strategy -> Risk: SignalCandidate
+Risk -> Signal: approved/rejected
+Signal -> Paper: create virtual bet
+Signal -> Notification: queue signal
+Paper -> Notification: settlement result
+@enduml

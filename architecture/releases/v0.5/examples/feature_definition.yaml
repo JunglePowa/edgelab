@@ -1,0 +1,15 @@
+code: rolling_total_goals_last_5
+name: Rolling total goals, last 5
+scope: MATCH_TEAM
+data_type: DECIMAL
+status: ACTIVE
+version:
+  number: 1
+  window:
+    type: LAST_N_COMPLETED_MATCHES
+    value: 5
+  temporal_policy:
+    cutoff: DECISION_TIME
+  missing_policy:
+    minimum_observations: 3
+    result: INSUFFICIENT_HISTORY

@@ -1,0 +1,21 @@
+@startuml
+title Experiment Run Sequence
+actor Researcher
+participant Registry
+participant DatasetBuilder
+participant FeatureEngine
+participant Trainer
+participant Validator
+participant ArtifactStore
+participant Reporter
+Researcher -> Registry: create experiment
+Registry -> DatasetBuilder: build dataset
+DatasetBuilder -> FeatureEngine: resolve snapshots
+FeatureEngine --> DatasetBuilder: features
+DatasetBuilder --> Registry: dataset version
+Registry -> Trainer: train folds
+Trainer -> Validator: predictions
+Validator -> ArtifactStore: metrics/artifacts
+Validator -> Reporter: results
+Reporter --> Registry: conclusion package
+@enduml

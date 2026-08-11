@@ -1,0 +1,16 @@
+@startuml
+title Risk Flow
+start
+:Load candidate;
+:Calculate stake;
+:Check bankroll;
+:Check exposure;
+:Check correlation;
+:Check stop rules;
+if (Pass?) then (yes)
+  :Approve and reserve;
+else (no)
+  :Reduce or reject;
+endif
+stop
+@enduml

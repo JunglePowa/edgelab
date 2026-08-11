@@ -1,0 +1,17 @@
+title: Logistic baseline for Over 2.5
+hypothesis: >
+  Market probability, rolling goal form and Elo difference improve
+  Brier score versus market baseline on future seasons.
+target: OVER_2_5
+dataset:
+  seasons:
+    train: [2020_2021, 2021_2022, 2022_2023]
+    validation: [2023_2024]
+    test: [2024_2025]
+  decision_time:
+    type: CLOSING
+model:
+  type: LOGISTIC_REGRESSION
+  random_seed: 42
+primary_metric: BRIER_SCORE
+benchmark: MARKET_BASELINE

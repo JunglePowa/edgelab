@@ -1,0 +1,25 @@
+@startuml
+title EdgeLab v0.6 Prediction Flow
+
+participant Scheduler
+participant FeatureService
+participant PredictionService
+participant Calibration
+participant MarketService
+participant ValueService
+participant StrategyService
+participant CandidateService
+
+Scheduler -> FeatureService: resolve snapshot
+FeatureService --> Scheduler: FeatureSnapshot
+Scheduler -> PredictionService: infer
+PredictionService -> Calibration: calibrate
+Calibration --> PredictionService: probability
+PredictionService --> Scheduler: Prediction
+Scheduler -> MarketService: eligible odds
+MarketService --> Scheduler: MarketEvaluation
+Scheduler -> ValueService: calculate
+ValueService --> Scheduler: ValueEvaluation
+Scheduler -> StrategyService: evaluate active strategies
+StrategyService -> CandidateService: create passed candidates
+@enduml

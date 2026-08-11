@@ -1,0 +1,16 @@
+@startuml
+title Binary Market Normalization
+
+rectangle "Over Odds" as O
+rectangle "Under Odds" as U
+component "1 / odds" as I
+component "Overround" as R
+component "Normalization Method" as N
+database "Market Evaluation" as M
+
+O --> I
+U --> I
+I --> R
+R --> N
+N --> M
+@enduml

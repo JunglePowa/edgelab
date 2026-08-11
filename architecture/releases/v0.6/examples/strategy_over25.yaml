@@ -1,0 +1,36 @@
+strategy:
+  code: portugal_over25_value
+  name: Portugal Over 2.5 Value
+  version: 1
+  target: OVER_2_5
+  decision_policy: CLOSING
+
+  compatibility:
+    model_targets:
+      - OVER_2_5
+    competitions:
+      - PT_PRIMEIRA_LIGA
+    calibration_required: true
+
+  odds_policy:
+    aggregation: MARKET_AVERAGE
+    max_age_seconds: 3600
+    require_both_sides: true
+
+  conditions:
+    all:
+      - field: offered_odds
+        operator: BETWEEN
+        value: [1.80, 2.00]
+      - field: calibrated_probability
+        operator: GTE
+        value: 0.57
+      - field: expected_return
+        operator: GTE
+        value: 0.04
+      - field: data_quality_status
+        operator: EQ
+        value: PASS
+
+  action:
+    type: CREATE_SIGNAL_CANDIDATE

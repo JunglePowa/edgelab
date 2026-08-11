@@ -1,0 +1,25 @@
+provider: football_data_uk
+mapping_version: 1
+competition: ENG_PREMIER_LEAGUE
+season: 2024_2025
+
+required_columns:
+  - Date
+  - HomeTeam
+  - AwayTeam
+  - FTHG
+  - FTAG
+
+columns:
+  match_date: Date
+  home_team: HomeTeam
+  away_team: AwayTeam
+  home_goals: FTHG
+  away_goals: FTAG
+  over_2_5_average: "Avg>2.5"
+  under_2_5_average: "Avg<2.5"
+  over_2_5_closing_average: "AvgC>2.5"
+  under_2_5_closing_average: "AvgC<2.5"
+
+missing_policy:
+  optional_odds: null

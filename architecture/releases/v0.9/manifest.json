@@ -1,0 +1,18 @@
+{
+  "version": "0.9",
+  "files": [
+    "README.md",
+    "docs/devops/ARCHITECTURE.md",
+    "docs/devops/DOCKER.md",
+    "docs/devops/CICD.md",
+    "docs/devops/OBSERVABILITY.md",
+    "docs/devops/SECRETS.md",
+    "docs/devops/BACKUPS.md",
+    "docs/devops/RELEASE.md",
+    "docs/runbooks/INCIDENT.md",
+    "docs/adr/ADR-046.md",
+    "docs/diagrams/deployment.puml",
+    "examples/docker-compose.services.yaml",
+    "prompts/NEXT_PHASE_v1.0.md"
+  ]
+}

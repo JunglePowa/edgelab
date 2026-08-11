@@ -1,0 +1,15 @@
+period:
+  from: 2020-08-01
+  to: 2025-06-30
+
+versions:
+  feature_set: over25_v3
+  model: logistic_over25_v2
+  strategy: portugal_over25_v1
+  risk_policy: conservative_paper_v1
+
+execution:
+  starting_bankroll: 10000
+  slippage_decimal: 0.01
+  missed_bet_rate: 0.02
+  random_seed: 42

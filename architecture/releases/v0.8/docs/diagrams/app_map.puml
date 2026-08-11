@@ -1,0 +1,13 @@
+@startuml
+package API
+package Dashboard
+package Admin
+package Prediction
+package Risk
+package Backtesting
+package PaperTrading
+API --> Prediction
+Prediction --> Risk
+Risk --> PaperTrading
+Backtesting --> Prediction
+@enduml

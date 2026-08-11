@@ -1,0 +1,28 @@
+@startuml
+title EdgeLab Free Provider Flow
+cloud "Football-Data.co.uk" as FDC
+cloud "football-data.org" as FDO
+cloud "ClubElo" as CE
+cloud "Open-Meteo" as OM
+cloud "Nominatim" as NOM
+cloud "Understat experimental" as US
+cloud "FBref manual" as FB
+rectangle "Provider Adapters" as A
+database "RAW Store" as RAW
+rectangle "Normalization" as N
+database "Normalized DB" as DB
+rectangle "Feature Engine" as FE
+database "Feature Snapshots" as FS
+FDC --> A
+FDO --> A
+CE --> A
+OM --> A
+NOM --> A
+US ..> A
+FB ..> RAW
+A --> RAW
+RAW --> N
+N --> DB
+DB --> FE
+FE --> FS
+@enduml

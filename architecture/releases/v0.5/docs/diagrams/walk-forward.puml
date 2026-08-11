@@ -1,0 +1,7 @@
+@startuml
+title Walk-Forward Validation
+rectangle "Fold 1" { [Train S1] --> [Validate S2] }
+rectangle "Fold 2" { [Train S1-S2] --> [Validate S3] }
+rectangle "Fold 3" { [Train S1-S3] --> [Validate S4] }
+rectangle "Final" { [Train/Validate S1-S4] --> [Test S5] }
+@enduml

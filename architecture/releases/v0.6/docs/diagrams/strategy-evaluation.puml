@@ -1,0 +1,20 @@
+@startuml
+title Strategy Evaluation
+
+start
+:Validate strategy version;
+:Check eligibility;
+
+if (Eligible?) then (yes)
+  :Evaluate typed condition tree;
+  if (All rules passed?) then (yes)
+    :Create Signal Candidate;
+  else (no)
+    :Persist condition rejection;
+  endif
+else (no)
+  :Persist eligibility rejection;
+endif
+
+stop
+@enduml

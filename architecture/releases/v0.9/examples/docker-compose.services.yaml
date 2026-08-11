@@ -1,0 +1,6 @@
+services:
+  web: {}
+  worker: {}
+  beat: {}
+  postgres: {}
+  redis: {}

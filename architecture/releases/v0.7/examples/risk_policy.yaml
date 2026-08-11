@@ -1,0 +1,12 @@
+code: conservative_paper_v1
+
+staking:
+  plan: FIXED_PERCENT
+  percent: 0.01
+
+limits:
+  single_bet_percent: 0.02
+  strategy_exposure_percent: 0.03
+  daily_exposure_percent: 0.05
+  total_open_exposure_percent: 0.10
+  max_drawdown_percent: 0.20

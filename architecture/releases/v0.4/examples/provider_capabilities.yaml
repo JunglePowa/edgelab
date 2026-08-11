@@ -1,0 +1,28 @@
+providers:
+  football_data_uk:
+    status: ACTIVE
+    capabilities:
+      - MATCHES
+      - RESULTS
+      - ODDS
+
+  football_data_org:
+    status: ACTIVE
+    capabilities:
+      - MATCHES
+      - RESULTS
+
+  clubelo:
+    status: ACTIVE
+    capabilities:
+      - RATINGS
+
+  open_meteo:
+    status: OPTIONAL
+    capabilities:
+      - WEATHER
+
+  understat:
+    status: EXPERIMENTAL
+    capabilities:
+      - STATISTICS
