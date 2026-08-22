@@ -22,12 +22,13 @@ Completed:
 Completed:
 
 - Phase 00 — Foundation;
-- Phase 01 — Core Football Domain.
+- Phase 01 — Core Football Domain;
+- Phase 02 — Historical Import.
 
 ## Current phase
 
 ```text
-Phase 01 — Core Football Domain
+Phase 02 — Historical Import
 ```
 
 ## MVP target

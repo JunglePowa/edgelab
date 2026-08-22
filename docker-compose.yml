@@ -27,7 +27,7 @@ services:
 
   beat:
     build: .
-    command: celery -A edgelab beat --loglevel=INFO
+    command: celery -A edgelab beat --loglevel=INFO --schedule=/tmp/celerybeat-schedule
     env_file: .env
     environment:
       DJANGO_SETTINGS_MODULE: edgelab.settings.local

@@ -9,3 +9,4 @@ __pycache__/
 htmlcov/
 staticfiles/
 db.sqlite3
+var/

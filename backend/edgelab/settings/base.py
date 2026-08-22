@@ -115,6 +115,9 @@ USE_TZ = True
 
 STATIC_URL = "static/"
 STATIC_ROOT = ROOT_DIR / "staticfiles"
+RAW_PAYLOAD_STORAGE_DIR = Path(
+    os.environ.get("RAW_PAYLOAD_STORAGE_DIR", str(ROOT_DIR / "var" / "raw_payloads"))
+)
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
