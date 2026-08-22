@@ -19,12 +19,15 @@ Completed:
 
 ## Implementation
 
-Not started.
+Completed:
+
+- Phase 00 — Foundation;
+- Phase 01 — Core Football Domain.
 
 ## Current phase
 
 ```text
-Phase 00 — Foundation
+Phase 01 — Core Football Domain
 ```
 
 ## MVP target
